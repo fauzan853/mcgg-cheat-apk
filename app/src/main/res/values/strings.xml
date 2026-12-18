@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">MCGG Predictor</string>
+    <string name="hero_title">MCGG PREDICTOR PRO</string>
+    <string name="hero_subtitle">Prediksi Lawan Berikutnya • Siklus 7 Pemain • OCR Overlay Offline</string>
+    <string name="status_overlay_active">Overlay Aktif</string>
+    <string name="status_overlay_idle">Overlay Siaga</string>
+    <string name="status_perm_ok">Izin Overlay OK</string>
+    <string name="status_perm_needed">Izin Overlay Diperlukan</string>
+    <string name="btn_activate_overlay">AKTIFKAN OVERLAY</string>
+    <string name="btn_stop_overlay">MATIKAN OVERLAY</string>
+    <string name="btn_stop_overlay_short">Matikan</string>
+    <string name="btn_open_full_in_app">BUKA FULL DALAM APLIKASI</string>
+    <string name="btn_back_to_menu">KEMBALI KE MENU</string>
+    <string name="cd_app_emblem">Logo MCGG Predictor Pro</string>
+    <string name="cd_back_to_menu">Kembali ke menu utama</string>
+    <string name="toast_overlay_started">Overlay MCGG aktif! Buka game sekarang.</string>
+    <string name="toast_overlay_stopped">Overlay dimatikan.</string>
+    <string name="toast_capture_denied">Izin tangkapan layar dibatalkan.</string>
+    <string name="overlay_notification_channel">MCGG Overlay Scanner</string>
+    <string name="overlay_notification_desc">Layanan overlay dan OCR scoreboard Magic Chess: Go Go</string>
+    <string name="overlay_notification_running">Overlay aktif • Mode hemat baterai (Siap Scan)</string>
+    <string name="guide_card_title">ALUR CARA MENGGUNAKAN</string>
+    <string name="guide_step_1">Tekan AKTIFKAN OVERLAY, izinkan Tampil di Atas Aplikasi Lain, lalu setujui izin Rekam Layar.</string>
+    <string name="guide_step_2">Buka game Magic Chess: Go Go. Jendela overlay mengambang akan muncul dengan status awal Siap P1.</string>
+    <string name="guide_step_3">Saat masuk fase PVP 1, tekan tombol SCAN P1 agar OCR membaca nama lawan pada scoreboard kanan atas.</string>
+    <string name="guide_step_4">Setelah nama lawan muncul pada status P1, tekan JEDA untuk mengunci lawan ke slot P1 dan lanjut ke P2.</string>
+    <string name="guide_step_5">Ulangi pola SCAN P[n] lalu JEDA secara bertahap dari P1 hingga P7 pada Babak 1 untuk mengunci siklus penuh.</string>
+    <string name="guide_step_6">Tekan [-] untuk mengecilkan overlay menjadi mode ringkas 2 prediksi teratas dengan tombol centang konfirmasi cepat.</string>
+    <string name="guide_step_7">Tandai pemain yang tereliminasi di menu Status Player agar deteksi Ghost/Mirror dan peluang Babak 2+ tetap akurat.</string>
+</resources>

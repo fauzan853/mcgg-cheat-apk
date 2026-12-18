@@ -1,0 +1,6 @@
+{
+  "name": "MCGG Predictor",
+  "description": "Magic Chess: Go Go Next-Opponent Predictor Pro with floating OCR overlay, P1-P7 scan-pause workflow, and 5-game empirical prediction model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
